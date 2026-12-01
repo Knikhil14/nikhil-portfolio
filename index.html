@@ -3,104 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kolluri Nikhil | Platform & DevOps Engineer</title>
-<meta name="description" content="Platform and DevOps engineer with 3.5+ years running Kubernetes, Terraform and CI/CD on Azure and AWS.">
+<title>Kolluri Nikhil | Platform &amp; DevOps Engineer</title>
+<meta name="description" content="Platform and DevOps engineer with 4 years running Kubernetes, Terraform and CI/CD on Azure and AWS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef2f6;--surface:#fff;--ink:#14202e;--muted:#54657a;--line:#cfd8e3;--accent:#1f5fbf;--ok:#1b7f52;--run:#b8590a;
+:root{--bg:#f7f8fa;--surface:#fff;--ink:#0f172a;--muted:#5b6678;--line:#e3e7ee;--accent:#2457d6;--accent-soft:#e8efff;--ok:#12805c;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1824;--surface:#172334;--ink:#e8eef6;--muted:#9fb0c4;--line:#2a3b52;--accent:#6aa5ff;--ok:#4cc790;--run:#f0a050}}
-:root[data-theme="dark"]{--bg:#0f1824;--surface:#172334;--ink:#e8eef6;--muted:#9fb0c4;--line:#2a3b52;--accent:#6aa5ff;--ok:#4cc790;--run:#f0a050}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b111c;--surface:#121a29;--ink:#e9eef7;--muted:#9aa8bd;--line:#223049;--accent:#7aa7ff;--accent-soft:#16233d;--ok:#4cc790}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b111c;--surface:#121a29;--ink:#e9eef7;--muted:#9aa8bd;--line:#223049;--accent:#7aa7ff;--accent-soft:#16233d;--ok:#4cc790}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Source Sans 3",system-ui,sans-serif}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Plus Jakarta Sans","Inter",system-ui,sans-serif;margin:0;line-height:1.15;letter-spacing:-.02em}
 a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
-nav{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1.1rem 0}
-nav .links{display:flex;gap:1.1rem;flex-wrap:wrap}
-nav a{color:var(--ink);text-decoration:none;font-weight:600}
-nav a:hover{color:var(--accent)}
-.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;font-size:.85rem}
-.hero{padding:3.5rem 0 3rem}
-.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:800;letter-spacing:-.03em}
-.hero .role{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(1.2rem,3vw,1.7rem);color:var(--accent);font-weight:700;margin:.8rem 0 1.2rem}
-.hero p.lead{max-width:44rem;font-size:1.2rem;color:var(--muted);margin:0 0 1.6rem}
-.btns{display:flex;gap:.8rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:58rem;margin:0 auto;padding:0 1.5rem}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.02em}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.4rem 0;border-bottom:1px solid var(--line)}
+nav .brand{font-weight:600;color:var(--ink)}
+nav .links{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav .links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500}
+nav .links a:hover{color:var(--accent)}
+.hero{padding:4.5rem 0 3.5rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;color:var(--ok);margin-bottom:1.2rem}
+.eyebrow::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--ok)}
+.hero h1{font-size:clamp(2.4rem,6.5vw,4.2rem);font-weight:800}
+.hero .role{font-family:"Plus Jakarta Sans",sans-serif;font-size:clamp(1.1rem,2.6vw,1.45rem);font-weight:600;color:var(--accent);margin:.7rem 0 1.3rem}
+.hero .lead{max-width:40rem;font-size:1.12rem;color:var(--muted);margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:8px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid var(--accent)}
 .btn.pri{background:var(--accent);color:var(--bg)}
-.btn.sec{color:var(--accent)}
-.pipe{margin-top:3rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.2rem}
-.pipe .cap{color:var(--muted);margin-bottom:1rem}
-.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
-.stage{padding:.2rem 1rem .2rem 0;position:relative}
-.stage:not(:last-child)::after{content:"";position:absolute;top:.75rem;left:2.2rem;right:.4rem;height:2px;background:var(--line)}
-.dot{width:1.5rem;height:1.5rem;border-radius:50%;background:var(--ok);display:block;margin-bottom:.7rem;position:relative;z-index:1}
-.stage.run .dot{background:var(--run);animation:pulse 1.8s ease-out 3}
-@keyframes pulse{0%{box-shadow:0 0 0 0 var(--run)}100%{box-shadow:0 0 0 14px transparent}}
-.stage b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.05rem}
-.stage span{color:var(--muted);font-size:.95rem}
-.st{font-size:.8rem;margin-top:.3rem;display:block}
-.ok{color:var(--ok)}.rn{color:var(--run)}
-section{padding:3rem 0;border-top:1px solid var(--line)}
-section h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1.6rem;letter-spacing:-.02em}
-.job{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.5rem;margin-bottom:1.25rem}
-.job header{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-bottom:.4rem}
-.job h3{font-size:1.4rem}
+.btn.sec{color:var(--accent);background:transparent}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1px;margin-top:3.2rem;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.stat{background:var(--surface);padding:1.2rem 1.3rem}
+.stat b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:1.8rem;font-weight:800;letter-spacing:-.03em}
+.stat span{color:var(--muted);font-size:.88rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.5vw,2rem);margin-bottom:.4rem;font-weight:700}
+.sub{color:var(--muted);margin:0 0 2rem}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.6rem;margin-bottom:1.1rem}
+.job header{display:flex;justify-content:space-between;align-items:baseline;gap:.3rem 1rem;flex-wrap:wrap}
+.job h3{font-size:1.2rem;font-weight:700}
 .job .when{color:var(--muted)}
-.job .client{color:var(--muted);margin:0 0 .8rem}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 1rem;padding:0;list-style:none}
-.tags li{border:1px solid var(--line);border-radius:999px;padding:.1rem .7rem;font-size:.88rem;color:var(--muted)}
-.job ul.pts{margin:0;padding-left:1.2rem}
-.job ul.pts li{margin-bottom:.55rem;max-width:50rem}
+.client{color:var(--muted);margin:.25rem 0 1rem;font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1.1rem;padding:0;list-style:none}
+.tags li{background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:.12rem .6rem;font-size:.8rem;font-weight:500}
+.pts{margin:0;padding-left:1.15rem}
+.pts li{margin-bottom:.5rem;max-width:46rem}
+.pts li::marker{color:var(--accent)}
 .metric{font-weight:600;color:var(--ok)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem 2rem}
-.skills h3{font-size:1.05rem;margin-bottom:.5rem;color:var(--accent)}
-.skills p{margin:0;color:var(--ink)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem}
-.two h3{font-size:1.15rem;margin-bottom:.7rem}
-.two ul{margin:0;padding-left:1.1rem}
-.two li{margin-bottom:.4rem}
-.contact p{font-size:1.2rem;max-width:36rem;color:var(--muted)}
-footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-@media (max-width:640px){
-.stages{grid-template-columns:1fr;gap:1.2rem}
-.stage:not(:last-child)::after{display:none}
-.stage{display:grid;grid-template-columns:2rem 1fr;gap:0 .5rem;padding:0}
-.stage .dot{grid-row:1/4;margin:.2rem 0 0}}
-@media (prefers-reduced-motion:reduce){.stage.run .dot{animation:none}html{scroll-behavior:auto}}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.6rem 2.2rem}
+.skills h3{font-size:.75rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:700;margin-bottom:.5rem}
+.skills p{margin:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+.two h3{font-size:.75rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:700;margin-bottom:.7rem}
+.two ul{margin:0;padding:0;list-style:none}
+.two li{margin-bottom:.55rem}
+.contact p{color:var(--muted);max-width:34rem;margin:0 0 1.5rem}
+footer{padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav aria-label="Main">
-<span class="mono">kolluri-nikhil</span>
+<span class="brand mono">kolluri.nikhil</span>
 <div class="links"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></div>
 </nav>
 
 <header class="hero">
+<div class="eyebrow mono">Open to new roles</div>
 <h1>Kolluri Nikhil</h1>
 <div class="role">Platform Engineer · DevOps Engineer</div>
-<p class="lead">I run production Kubernetes, Terraform and CI/CD pipelines on Azure and AWS, with security checks built into every deployment. 3.5+ years keeping platforms stable for teams in the US and UK.</p>
+<p class="lead">I run production Kubernetes, Terraform and CI/CD pipelines on Azure and AWS, with security checks built into every deployment. 4 years keeping platforms stable for teams in the US and UK.</p>
 <div class="btns">
 <a class="btn pri" href="mailto:nikhilkolluri14@gmail.com">Email me</a>
 <a class="btn sec" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener">View LinkedIn</a>
 </div>
-
-<div class="pipe" role="group" aria-label="Career pipeline">
-<div class="cap mono">career pipeline · 3 stages</div>
-<div class="stages">
-<div class="stage"><i class="dot" aria-hidden="true"></i><b>Software Engineer</b><span>Craft CI (QTX) · 2023</span><span class="st mono ok">passed</span></div>
-<div class="stage"><i class="dot" aria-hidden="true"></i><b>Platform Engineer</b><span>WorX Software · 2024–25</span><span class="st mono ok">passed</span></div>
-<div class="stage run"><i class="dot" aria-hidden="true"></i><b>Platform Engineer</b><span>LifeNet Health · 2025–now</span><span class="st mono rn">running</span></div>
-</div>
+<div class="stats">
+<div class="stat"><b>4</b><span>Years in cloud and platform work</span></div>
+<div class="stat"><b>30%</b><span>Faster build and deploy cycles</span></div>
+<div class="stat"><b>2</b><span>Clouds: Azure and AWS</span></div>
+<div class="stat"><b>US · UK</b><span>Client teams supported</span></div>
 </div>
 </header>
 
 <section id="experience">
 <h2>Experience</h2>
+<p class="sub">Platform and infrastructure work for enterprise clients.</p>
 
 <article class="job">
 <header><h3>Platform Engineer</h3><span class="when mono">May 2025 – Present</span></header>
@@ -119,7 +111,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 </article>
 
 <article class="job">
-<header><h3>Platform Engineer</h3><span class="when mono">Mar 2024 – Apr 2025</span></header>
+<header><h3>DevOps Engineer</h3><span class="when mono">Mar 2024 – Apr 2025</span></header>
 <p class="client">Poornam Infovision (Bobcares) · Client: WorX Software (TagworX), UK</p>
 <ul class="tags"><li>AWS</li><li>Terraform</li><li>CodePipeline</li><li>Bitbucket</li><li>MongoDB Atlas</li><li>Prometheus</li><li>Grafana</li></ul>
 <ul class="pts">
@@ -145,6 +137,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 
 <section id="skills">
 <h2>Skills</h2>
+<p class="sub">Tools I use day to day.</p>
 <div class="skills">
 <div><h3>Cloud</h3><p>Azure, AWS, GCP</p></div>
 <div><h3>Containers and orchestration</h3><p>Kubernetes (AKS, EKS), Docker, Helm, Istio, NGINX</p></div>
@@ -160,6 +153,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 
 <section id="credentials">
 <h2>Credentials</h2>
+<p class="sub">Certifications, education and languages.</p>
 <div class="two">
 <div><h3>Certifications</h3><ul>
 <li>AWS Certified Solutions Architect – Associate (in progress)</li>
