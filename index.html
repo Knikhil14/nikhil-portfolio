@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kolluri Nikhil | Platform &amp; DevOps Engineer</title>
-<meta name="description" content="Platform and DevOps engineer with 4 years running Kubernetes, Terraform and CI/CD on Azure and AWS.">
+<title>Kolluri Nikhil | DevOps, DevSecOps &amp; Platform Engineer</title>
+<meta name="description" content="DevOps, DevSecOps and Platform engineer with 4 years running Kubernetes, Terraform and CI/CD on Azure and AWS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -63,6 +63,29 @@ section h2{font-size:clamp(1.5rem,3.5vw,2rem);margin-bottom:.4rem;font-weight:70
 .two li{margin-bottom:.55rem}
 .contact p{color:var(--muted);max-width:34rem;margin:0 0 1.5rem}
 footer{padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+:root{--g1:rgba(36,87,214,.28);--g2:rgba(168,85,247,.22);--g3:rgba(20,184,166,.22);--glass:rgba(255,255,255,.55);--glass-line:rgba(255,255,255,.75);--shadow:0 8px 32px rgba(31,50,100,.10)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--g1:rgba(80,130,255,.28);--g2:rgba(168,85,247,.22);--g3:rgba(20,184,166,.16);--glass:rgba(24,36,58,.5);--glass-line:rgba(255,255,255,.10);--shadow:0 8px 32px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--g1:rgba(80,130,255,.28);--g2:rgba(168,85,247,.22);--g3:rgba(20,184,166,.16);--glass:rgba(24,36,58,.5);--glass-line:rgba(255,255,255,.10);--shadow:0 8px 32px rgba(0,0,0,.35)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(42rem 32rem at 8% 0%,var(--g1),transparent 65%),radial-gradient(38rem 30rem at 98% 22%,var(--g2),transparent 65%),radial-gradient(44rem 32rem at 40% 100%,var(--g3),transparent 65%)}
+.job,.stats{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);border:1px solid var(--glass-line);box-shadow:var(--shadow),inset 0 1px 0 var(--glass-line)}
+.stats{background:var(--glass-line)}
+.stat{background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.tags li{background:var(--glass);border:1px solid var(--glass-line)}
+nav{background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--glass-line);border-radius:14px;padding:.9rem 1.2rem;margin-top:1rem;box-shadow:var(--shadow)}
+.hero h1{background:linear-gradient(110deg,var(--ink) 30%,var(--accent));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;padding-bottom:.1em}
+.roles{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem}
+.roles span{font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:.95rem;padding:.35rem .9rem;border-radius:999px;color:var(--accent);background:var(--glass);border:1px solid var(--accent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn.pri{box-shadow:0 6px 20px -6px var(--accent)}
+section h2{display:flex;align-items:center;gap:.7rem}
+section h2::before{content:"";width:.3rem;height:1.2em;border-radius:4px;background:linear-gradient(var(--accent),#a855f7)}
+.skills>div,.two>div{background:var(--glass);border:1px solid var(--glass-line);border-radius:12px;padding:1.1rem 1.25rem;box-shadow:var(--shadow);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.skills{gap:1rem}.two{gap:1rem}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.ccard{display:flex;flex-direction:column;gap:.3rem;padding:1.1rem 1.25rem;border-radius:12px;text-decoration:none;color:var(--ink);background:var(--glass);border:1px solid var(--glass-line);box-shadow:var(--shadow);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);overflow-wrap:anywhere}
+.ccard .mono{color:var(--accent);text-transform:uppercase}
+.ccard b{font-weight:600}
+.ccard:hover{border-color:var(--accent)}
+@media (prefers-reduced-motion:no-preference){.job,.ccard,.skills>div{transition:transform .2s ease,border-color .2s ease}.job:hover,.ccard:hover,.skills>div:hover{transform:translateY(-3px);border-color:var(--accent)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -76,10 +99,11 @@ footer{padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.85rem;border-top:1p
 <header class="hero">
 <div class="eyebrow mono">Open to new roles</div>
 <h1>Kolluri Nikhil</h1>
-<div class="role">Platform Engineer · DevOps Engineer</div>
+<div class="roles"><span>DevOps Engineer</span><span>DevSecOps Engineer</span><span>Platform Engineer</span></div>
 <p class="lead">I run production Kubernetes, Terraform and CI/CD pipelines on Azure and AWS, with security checks built into every deployment. 4 years keeping platforms stable for teams in the US and UK.</p>
 <div class="btns">
 <a class="btn pri" href="mailto:nikhilkolluri14@gmail.com">Email me</a>
+<a class="btn sec" href="tel:+919182773929">Call +91 91827 73929</a>
 <a class="btn sec" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener">View LinkedIn</a>
 </div>
 <div class="stats">
@@ -111,7 +135,7 @@ footer{padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.85rem;border-top:1p
 </article>
 
 <article class="job">
-<header><h3>DevOps Engineer</h3><span class="when mono">Mar 2024 – Apr 2025</span></header>
+<header><h3>Platform Engineer</h3><span class="when mono">Mar 2024 – Apr 2025</span></header>
 <p class="client">Poornam Infovision (Bobcares) · Client: WorX Software (TagworX), UK</p>
 <ul class="tags"><li>AWS</li><li>Terraform</li><li>CodePipeline</li><li>Bitbucket</li><li>MongoDB Atlas</li><li>Prometheus</li><li>Grafana</li></ul>
 <ul class="pts">
@@ -167,10 +191,11 @@ footer{padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.85rem;border-top:1p
 
 <section id="contact" class="contact">
 <h2>Let’s talk</h2>
-<p>I’m open to Platform, DevOps and Cloud Infrastructure roles. Based in Kochi, India.</p>
-<div class="btns">
-<a class="btn pri" href="mailto:nikhilkolluri14@gmail.com">nikhilkolluri14@gmail.com</a>
-<a class="btn sec" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener">linkedin.com/in/kolluri-nikhil</a>
+<p>I’m open to DevOps, DevSecOps, Platform and Cloud Infrastructure roles. Based in Kochi, India.</p>
+<div class="cgrid">
+<a class="ccard" href="mailto:nikhilkolluri14@gmail.com"><span class="mono">Email</span><b>nikhilkolluri14@gmail.com</b></a>
+<a class="ccard" href="tel:+919182773929"><span class="mono">Phone</span><b>+91 91827 73929</b></a>
+<a class="ccard" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener"><span class="mono">LinkedIn</span><b>linkedin.com/in/kolluri-nikhil</b></a>
 </div>
 </section>
 
