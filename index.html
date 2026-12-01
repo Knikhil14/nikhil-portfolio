@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kolluri Nikhil | Platform & DevOps Engineer</title>
+<meta name="description" content="Platform and DevOps engineer with 3.5+ years running Kubernetes, Terraform and CI/CD on Azure and AWS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f6;--surface:#fff;--ink:#14202e;--muted:#54657a;--line:#cfd8e3;--accent:#1f5fbf;--ok:#1b7f52;--run:#b8590a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1824;--surface:#172334;--ink:#e8eef6;--muted:#9fb0c4;--line:#2a3b52;--accent:#6aa5ff;--ok:#4cc790;--run:#f0a050}}
+:root[data-theme="dark"]{--bg:#0f1824;--surface:#172334;--ink:#e8eef6;--muted:#9fb0c4;--line:#2a3b52;--accent:#6aa5ff;--ok:#4cc790;--run:#f0a050}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1.1rem 0}
+nav .links{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;font-size:.85rem}
+.hero{padding:3.5rem 0 3rem}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:800;letter-spacing:-.03em}
+.hero .role{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(1.2rem,3vw,1.7rem);color:var(--accent);font-weight:700;margin:.8rem 0 1.2rem}
+.hero p.lead{max-width:44rem;font-size:1.2rem;color:var(--muted);margin:0 0 1.6rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.pri{background:var(--accent);color:var(--bg)}
+.btn.sec{color:var(--accent)}
+.pipe{margin-top:3rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.2rem}
+.pipe .cap{color:var(--muted);margin-bottom:1rem}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.stage{padding:.2rem 1rem .2rem 0;position:relative}
+.stage:not(:last-child)::after{content:"";position:absolute;top:.75rem;left:2.2rem;right:.4rem;height:2px;background:var(--line)}
+.dot{width:1.5rem;height:1.5rem;border-radius:50%;background:var(--ok);display:block;margin-bottom:.7rem;position:relative;z-index:1}
+.stage.run .dot{background:var(--run);animation:pulse 1.8s ease-out 3}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--run)}100%{box-shadow:0 0 0 14px transparent}}
+.stage b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.05rem}
+.stage span{color:var(--muted);font-size:.95rem}
+.st{font-size:.8rem;margin-top:.3rem;display:block}
+.ok{color:var(--ok)}.rn{color:var(--run)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1.6rem;letter-spacing:-.02em}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.5rem;margin-bottom:1.25rem}
+.job header{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-bottom:.4rem}
+.job h3{font-size:1.4rem}
+.job .when{color:var(--muted)}
+.job .client{color:var(--muted);margin:0 0 .8rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 1rem;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:.1rem .7rem;font-size:.88rem;color:var(--muted)}
+.job ul.pts{margin:0;padding-left:1.2rem}
+.job ul.pts li{margin-bottom:.55rem;max-width:50rem}
+.metric{font-weight:600;color:var(--ok)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem 2rem}
+.skills h3{font-size:1.05rem;margin-bottom:.5rem;color:var(--accent)}
+.skills p{margin:0;color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem}
+.two h3{font-size:1.15rem;margin-bottom:.7rem}
+.two ul{margin:0;padding-left:1.1rem}
+.two li{margin-bottom:.4rem}
+.contact p{font-size:1.2rem;max-width:36rem;color:var(--muted)}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:640px){
+.stages{grid-template-columns:1fr;gap:1.2rem}
+.stage:not(:last-child)::after{display:none}
+.stage{display:grid;grid-template-columns:2rem 1fr;gap:0 .5rem;padding:0}
+.stage .dot{grid-row:1/4;margin:.2rem 0 0}}
+@media (prefers-reduced-motion:reduce){.stage.run .dot{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+<span class="mono">kolluri-nikhil</span>
+<div class="links"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+<h1>Kolluri Nikhil</h1>
+<div class="role">Platform Engineer · DevOps Engineer</div>
+<p class="lead">I run production Kubernetes, Terraform and CI/CD pipelines on Azure and AWS, with security checks built into every deployment. 3.5+ years keeping platforms stable for teams in the US and UK.</p>
+<div class="btns">
+<a class="btn pri" href="mailto:nikhilkolluri14@gmail.com">Email me</a>
+<a class="btn sec" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener">View LinkedIn</a>
+</div>
+
+<div class="pipe" role="group" aria-label="Career pipeline">
+<div class="cap mono">career pipeline · 3 stages</div>
+<div class="stages">
+<div class="stage"><i class="dot" aria-hidden="true"></i><b>Software Engineer</b><span>Craft CI (QTX) · 2023</span><span class="st mono ok">passed</span></div>
+<div class="stage"><i class="dot" aria-hidden="true"></i><b>Platform Engineer</b><span>WorX Software · 2024–25</span><span class="st mono ok">passed</span></div>
+<div class="stage run"><i class="dot" aria-hidden="true"></i><b>Platform Engineer</b><span>LifeNet Health · 2025–now</span><span class="st mono rn">running</span></div>
+</div>
+</div>
+</header>
+
+<section id="experience">
+<h2>Experience</h2>
+
+<article class="job">
+<header><h3>Platform Engineer</h3><span class="when mono">May 2025 – Present</span></header>
+<p class="client">Poornam Infovision (Bobcares) · Client: LifeNet Health, Virginia, USA</p>
+<ul class="tags"><li>Azure</li><li>AKS</li><li>Terraform</li><li>Istio</li><li>Azure DevOps</li><li>Prometheus</li><li>Grafana</li></ul>
+<ul class="pts">
+<li>Manage production AKS clusters across Dev, UAT and Production: cluster upgrades, node image updates, certificate renewals and probe troubleshooting.</li>
+<li>Locked down the network with Private Endpoints and Private DNS for AKS, ACR, Storage and Cosmos DB, removing public exposure.</li>
+<li>Added SonarQube, Trivy and OWASP Dependency-Check to Azure DevOps pipelines on self-hosted agents, so code and image checks run before every deploy.</li>
+<li>Automated ConfigMap updates, ACR cleanup, deployments and disaster recovery backups with Bash.</li>
+<li>Deploy containerized apps with Helm charts and rolling updates; manage Istio Virtual Services and upgrades through CI/CD.</li>
+<li>Built Azure Managed Prometheus and Grafana dashboards for faster incident troubleshooting.</li>
+<li>Run a highly available Kubernetes cluster with persistent storage for event-driven microservice messaging, and tuned Cosmos DB throughput.</li>
+<li>Lead root cause analysis with developers, QA and client stakeholders to improve reliability.</li>
+</ul>
+</article>
+
+<article class="job">
+<header><h3>Platform Engineer</h3><span class="when mono">Mar 2024 – Apr 2025</span></header>
+<p class="client">Poornam Infovision (Bobcares) · Client: WorX Software (TagworX), UK</p>
+<ul class="tags"><li>AWS</li><li>Terraform</li><li>CodePipeline</li><li>Bitbucket</li><li>MongoDB Atlas</li><li>Prometheus</li><li>Grafana</li></ul>
+<ul class="pts">
+<li>Designed and ran AWS infrastructure on EC2, VPC, IAM, Route 53, ALB, S3, CloudFront and CloudWatch.</li>
+<li>Wrote reusable Terraform modules and built CI/CD with CodePipeline, CodeBuild and SonarCloud, <span class="metric">cutting build and deploy time by 30%</span>.</li>
+<li>Containerized microservices with Docker, set up Nginx as a reverse proxy, and connected MongoDB Atlas.</li>
+<li>Hardened security with WAF, Secrets Manager, KMS, SSL/TLS, CSP and CORS.</li>
+<li>Set up CloudWatch, SNS and CloudTrail for monitoring, alerting and audit logs; S3 lifecycle policies and backups.</li>
+</ul>
+</article>
+
+<article class="job">
+<header><h3>Software Engineer</h3><span class="when mono">Jun 2023 – Jan 2024</span></header>
+<p class="client">Poornam Infovision (Bobcares) · Client: Craft CI (QTX)</p>
+<ul class="tags"><li>AWS</li><li>Linux</li><li>Bitbucket</li><li>Laravel</li><li>Angular</li><li>MySQL</li></ul>
+<ul class="pts">
+<li>Designed scalable AWS infrastructure for a Laravel, Angular and MySQL SaaS app: EC2 Auto Scaling, ALB, RDS Multi-AZ with Read Replicas, Amplify, S3 and ElastiCache (Redis).</li>
+<li>Added WAF, GuardDuty, Security Hub, IAM and SSL/TLS, with CloudWatch for monitoring and alerts.</li>
+<li>Resolved deployment, CORS, API connectivity and networking issues across dev and production.</li>
+</ul>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Cloud</h3><p>Azure, AWS, GCP</p></div>
+<div><h3>Containers and orchestration</h3><p>Kubernetes (AKS, EKS), Docker, Helm, Istio, NGINX</p></div>
+<div><h3>Infrastructure as code</h3><p>Terraform</p></div>
+<div><h3>CI/CD</h3><p>Azure DevOps, AWS CodePipeline, Jenkins, Bitbucket, GitHub Actions, self-hosted agents</p></div>
+<div><h3>Monitoring</h3><p>Prometheus, Grafana, AWS CloudWatch</p></div>
+<div><h3>Security</h3><p>Trivy, OWASP Dependency-Check, SonarQube, AWS WAF, Secrets Manager, KMS, GuardDuty</p></div>
+<div><h3>Source control</h3><p>Git, GitHub, Azure Repos, Bitbucket, AWS CodeCommit</p></div>
+<div><h3>Databases</h3><p>Cosmos DB, Azure Table Storage, MySQL, AWS RDS, MongoDB Atlas</p></div>
+<div><h3>Scripting and tools</h3><p>Bash, Linux, basic Python, Jira</p></div>
+</div>
+</section>
+
+<section id="credentials">
+<h2>Credentials</h2>
+<div class="two">
+<div><h3>Certifications</h3><ul>
+<li>AWS Certified Solutions Architect – Associate (in progress)</li>
+<li>AWS Cloud Practitioner, KodeKloud (2023)</li>
+<li>CCNA Routing and Switching, Cisco (2020)</li></ul></div>
+<div><h3>Education</h3><ul>
+<li>B.Tech, Electronics and Communications Engineering<br>CMR Engineering College, Hyderabad · 2017–2021</li></ul></div>
+<div><h3>Languages</h3><ul><li>English (advanced)</li><li>Telugu (advanced)</li><li>Hindi (intermediate)</li></ul></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Let’s talk</h2>
+<p>I’m open to Platform, DevOps and Cloud Infrastructure roles. Based in Kochi, India.</p>
+<div class="btns">
+<a class="btn pri" href="mailto:nikhilkolluri14@gmail.com">nikhilkolluri14@gmail.com</a>
+<a class="btn sec" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener">linkedin.com/in/kolluri-nikhil</a>
+</div>
+</section>
+
+<footer>© 2026 Kolluri Nikhil</footer>
+</div>
+</body>
+</html>
