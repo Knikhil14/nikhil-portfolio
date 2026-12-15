@@ -1,28 +1,197 @@
-<header class="hero">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kolluri Nikhil | Platform, DevOps &amp; DevSecOps Engineer</title>
+<meta name="description" content="Platform, DevOps and DevSecOps engineer with 4+ years running Kubernetes (AKS/EKS), Terraform and CI/CD on Azure and AWS for US and UK clients.">
+<meta name="theme-color" content="#070b14">
+<meta property="og:title" content="Kolluri Nikhil | Platform, DevOps & DevSecOps Engineer">
+<meta property="og:description" content="Production Kubernetes, Terraform and secure CI/CD on Azure and AWS.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Kolluri Nikhil","jobTitle":"Platform Engineer","email":"mailto:nikhilkolluri14@gmail.com","telephone":"+919182773929","address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://linkedin.com/in/kolluri-nikhil"]}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#070b14;--surface:#0e1626;--ink:#e8edf7;--muted:#97a3ba;--line:#1d2a42;--accent:#5b8cff;--accent2:#ffb454;--soft:rgba(91,140,255,.12);--ok:#3ddc97;--glass:rgba(14,22,38,.62);--edge:rgba(255,255,255,.08);--shadow:0 14px 40px rgba(0,0,0,.45);--grid:rgba(255,255,255,.045);--a1:rgba(91,140,255,.30);--a2:rgba(255,180,84,.14);--a3:rgba(61,220,151,.13)}
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f6fb;--surface:#fff;--ink:#0f172a;--muted:#546179;--line:#dde3ee;--accent:#2457d6;--accent2:#c2410c;--soft:#e8efff;--ok:#0f7d58;--glass:rgba(255,255,255,.7);--edge:rgba(15,23,42,.08);--shadow:0 12px 32px rgba(31,50,100,.12);--grid:rgba(15,23,42,.05);--a1:rgba(36,87,214,.22);--a2:rgba(251,146,60,.16);--a3:rgba(20,184,166,.16)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);overflow-x:hidden}
+h1,h2,h3{font-family:"Sora","Inter",sans-serif;margin:0;line-height:1.15;letter-spacing:-.02em}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.8rem}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+/* background: grid + drifting aurora + cursor spotlight */
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000 30%,transparent 85%);mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000 30%,transparent 85%)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.85}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);animation:drift 22s ease-in-out infinite alternate}
+.b1{width:34rem;height:34rem;left:-8rem;top:-8rem;background:var(--a1)}
+.b2{width:30rem;height:30rem;right:-6rem;top:20vh;background:var(--a2);animation-duration:28s}
+.b3{width:32rem;height:32rem;left:30%;bottom:-12rem;background:var(--a3);animation-duration:32s}
+@keyframes drift{to{transform:translate(6rem,4rem) scale(1.15)}}
+.spot{position:absolute;width:30rem;height:30rem;margin:-15rem 0 0 -15rem;left:var(--mx,50%);top:var(--my,30%);background:radial-gradient(circle,var(--a1),transparent 65%);opacity:.7;transition:opacity .3s}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:60}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);border:1px solid var(--edge);box-shadow:var(--shadow)}
+nav{position:sticky;top:.8rem;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:.75rem 1.2rem;margin-top:1rem;border-radius:14px}
+nav .brand{font-weight:500;color:var(--ink);text-decoration:none}
+nav .brand i{color:var(--ok);font-style:normal}
+nav .right,nav .links{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+nav .links a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:500;padding:.15rem 0;border-bottom:2px solid transparent}
+nav .links a:hover,nav .links a.on{color:var(--ink);border-color:var(--accent)}
+.tbtn{background:transparent;border:1px solid var(--edge);color:var(--ink);width:2.2rem;height:2.2rem;border-radius:50%;cursor:pointer}
+.tbtn:hover{border-color:var(--accent)}
+/* hero */
+.hero{padding:4.5rem 0 3rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;color:var(--ok);margin-bottom:1.1rem;padding:.3rem .8rem;border-radius:999px;border:1px solid var(--edge);background:var(--glass)}
+.eyebrow::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--ok)}70%,100%{box-shadow:0 0 0 .6rem transparent}}
+.hero h1{font-size:clamp(2.6rem,7vw,4.4rem);font-weight:800;background:linear-gradient(110deg,var(--ink) 30%,var(--accent) 75%,var(--accent2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.1em}
+.typed{font-family:"Sora",sans-serif;font-weight:700;font-size:clamp(1.05rem,3.4vw,1.3rem);margin:.9rem 0 1.1rem;min-height:1.7em;color:var(--accent)}
+.typed::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--accent2);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);font-size:1.08rem;max-width:36rem;margin:0 0 1.6rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.25rem;border-radius:10px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid var(--accent);transition:transform .2s,box-shadow .2s}
+.btn.pri{background:linear-gradient(135deg,var(--accent),#8b5cf6);border-color:transparent;color:#fff;box-shadow:0 8px 24px -8px var(--accent)}
+.btn.sec{color:var(--ink);background:var(--glass)}
+.btn:hover{transform:translateY(-2px)}
+/* terminal */
+.term{border-radius:14px;overflow:hidden;font-family:"JetBrains Mono",monospace;font-size:.78rem;line-height:1.7}
+.term .bar{display:flex;gap:.4rem;align-items:center;padding:.6rem .9rem;border-bottom:1px solid var(--edge);color:var(--muted)}
+.term .bar i{width:.65rem;height:.65rem;border-radius:50%;background:#ff5f57}.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
+.term .bar span{margin-left:.6rem}
+.term pre{margin:0;padding:1rem 1.1rem;white-space:pre-wrap;overflow-x:auto}
+.term .p{color:var(--ok)}.term .c{color:var(--accent2)}.term .d{color:var(--muted)}.term .ok{color:var(--ok)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));margin-bottom:1rem;border-radius:14px;overflow:hidden}
+.stat{padding:1.2rem 1.3rem;border-right:1px solid var(--edge)}
+.stat:last-child{border:0}
+.stat b{display:block;font-family:"Sora",sans-serif;font-size:1.9rem;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.stat span{color:var(--muted);font-size:.86rem}
+section{padding:3.2rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.5vw,2rem);margin-bottom:.4rem;font-weight:700;display:flex;align-items:center;gap:.7rem}
+section h2::before{content:"";width:.3rem;height:1.2em;border-radius:4px;background:linear-gradient(var(--accent),var(--accent2))}
+.sub{color:var(--muted);margin:0 0 2rem}
+.about p{max-width:46rem;margin:0 0 1rem}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin-top:1.5rem}
+.hl div{padding:1.1rem 1.25rem;border-radius:12px}
+.hl b{display:block;font-family:"Sora",sans-serif;margin-bottom:.25rem}
+.hl span{color:var(--muted);font-size:.92rem}
+.timeline{position:relative;padding-left:1.8rem}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(var(--accent),var(--accent2),transparent)}
+.job{position:relative;border-radius:14px;padding:1.6rem;margin-bottom:1.2rem;transition:transform .2s,border-color .2s}
+.job:hover{border-color:var(--accent)}
+.job::before{content:"";position:absolute;left:-1.78rem;top:1.9rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job header{display:flex;justify-content:space-between;align-items:baseline;gap:.3rem 1rem;flex-wrap:wrap}
+.job h3{font-size:1.2rem}
+.when{color:var(--accent);background:var(--soft);padding:.2rem .6rem;border-radius:6px}
+.client{color:var(--muted);margin:.3rem 0 1rem;font-size:.95rem}
+.client b{color:var(--ink);font-weight:600}
+.tags,.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.tags{margin-bottom:1.1rem}
+.tags li{background:var(--soft);color:var(--accent);border-radius:6px;padding:.12rem .6rem;font-size:.8rem;font-weight:500}
+.pts{margin:0;padding-left:1.15rem}
+.pts li{margin-bottom:.5rem;max-width:48rem}
+.pts li::marker{color:var(--accent)}
+.metric{font-weight:600;color:var(--ok)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem}
+.skills>div,.two>div{border-radius:12px;padding:1.1rem 1.25rem}
+.skills h3,.two h3{font-size:.85rem;color:var(--accent2);font-weight:700;margin-bottom:.7rem}
+.chips li{font-size:.82rem;font-weight:500;padding:.18rem .6rem;border-radius:6px;background:var(--soft);border:1px solid var(--edge)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.two ul{margin:0;padding:0;list-style:none}
+.two li{margin-bottom:.55rem}
+.two small,.muted{color:var(--muted)}
+.rcard{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;flex-wrap:wrap;padding:1.4rem 1.6rem;border-radius:14px}
+.rcard h3{font-size:1.1rem;margin-bottom:.3rem}
+.rcard p{margin:0}
+.contact p{color:var(--muted);max-width:36rem;margin:0 0 1.5rem}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.ccard{display:flex;flex-direction:column;gap:.3rem;padding:1.1rem 1.25rem;border-radius:12px;text-decoration:none;color:var(--ink);overflow-wrap:anywhere;transition:transform .2s,border-color .2s}
+.ccard:hover{transform:translateY(-3px);border-color:var(--accent)}
+.ccard .mono{color:var(--accent2)}
+footer{padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:3rem}}
+@media (max-width:640px){nav .links{gap:.8rem}.timeline{padding-left:1.4rem}.job::before{left:-1.4rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.blob,.eyebrow::before,.typed::after{animation:none}.spot{display:none}}
+@media print{.bg,nav,.progress,.btns,.tbtn,.term{display:none}body{background:#fff;color:#000}.glass{box-shadow:none;background:#fff;backdrop-filter:none}.rv{opacity:1;transform:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="spot" id="spot"></div></div>
+<div class="wrap">
+<nav class="glass" aria-label="Main">
+<a class="brand mono" href="#top"><i>●</i> kolluri.nikhil</a>
+<div class="right">
+<div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div>
+<button class="tbtn" id="theme" type="button" aria-label="Toggle light and dark theme">◐</button>
+</div>
+</nav>
+
+<main id="main">
+<header class="hero" id="top">
+<div>
 <div class="eyebrow mono">Open to new roles</div>
 <h1>Kolluri Nikhil</h1>
-<div class="roles"><span>Platform Engineer</span><span>DevOps Engineer</span><span>DevSecOps Engineer</span></div>
+<div class="typed" id="typed" aria-label="Platform | DevOps | DevSecOps Engineer">Platform | DevOps | DevSecOps Engineer</div>
 <p class="lead">I build, secure and operate production cloud platforms on Azure and AWS: Kubernetes (AKS/EKS), Terraform, Helm, Istio and CI/CD with security checks built into every deployment. 4+ years supporting international clients in the US and UK.</p>
 <div class="btns">
 <a class="btn pri" href="mailto:nikhilkolluri14@gmail.com">Email me</a>
-<a class="btn sec" href="tel:+919182773929">Call +91 91827 73929</a>
+<a class="btn sec" href="Kolluri_Nikhil_Resume.pdf" download>Download resume</a>
 <a class="btn sec" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener">View LinkedIn</a>
+<a class="btn sec" href="tel:+919182773929">Call +91 91827 73929</a>
 </div>
-<div class="stats">
-<div class="stat"><b>4+</b><span>Years in cloud and platform work</span></div>
-<div class="stat"><b>30%</b><span>Faster build and deploy cycles</span></div>
-<div class="stat"><b>2</b><span>Clouds: Azure and AWS</span></div>
-<div class="stat"><b>US · UK</b><span>Client teams supported</span></div>
+</div>
+<div class="term glass" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i><span>nikhil@platform ~</span></div>
+<pre><span class="p">$</span> kubectl get nodes
+<span class="d">NAME            STATUS   ROLES    VERSION</span>
+aks-prod-01     <span class="ok">Ready</span>    agent    v1.30
+aks-prod-02     <span class="ok">Ready</span>    agent    v1.30
+<span class="p">$</span> terraform plan
+<span class="d">No changes. Dev, UAT, Prod in sync.</span>
+<span class="p">$</span> trivy image app:latest
+<span class="ok">0 CRITICAL</span> <span class="d">· pipeline gate passed</span>
+<span class="p">$</span> <span class="c">helm upgrade --install app ./chart</span>
+<span class="ok">Release "app" upgraded</span></pre>
 </div>
 </header>
+<div class="stats glass">
+<div class="stat"><b data-count="4" data-suffix="+">4+</b><span>Years in cloud and platform work</span></div>
+<div class="stat"><b data-count="30" data-suffix="%">30%</b><span>Faster build and deploy cycles</span></div>
+<div class="stat"><b data-count="2">2</b><span>Clouds: Azure and AWS</span></div>
+<div class="stat"><b>US · UK</b><span>Client teams supported</span></div>
+</div>
 
-<section id="experience">
+<section id="about" class="about rv">
+<h2>About</h2>
+<p class="sub">What I do and how I work.</p>
+<p>Platform and DevOps engineer focused on building, securing and operating production cloud platforms for international clients. I own multi-environment Kubernetes clusters, automate operational work, and partner with developers, QA and client stakeholders to improve reliability and release quality.</p>
+<div class="hl">
+<div class="glass"><b>Secure by default</b><span>Private networking, image scanning and secrets management in every pipeline.</span></div>
+<div class="glass"><b>Everything as code</b><span>Reusable Terraform modules for consistent Dev, UAT and Production.</span></div>
+<div class="glass"><b>Observable systems</b><span>Prometheus, Grafana and CloudWatch for faster incident response.</span></div>
+</div>
+</section>
+
+<section id="experience" class="rv">
 <h2>Experience</h2>
 <p class="sub">Platform and infrastructure work for enterprise clients.</p>
+<div class="timeline">
 
-<article class="job">
+<article class="job glass">
 <header><h3>Platform Engineer</h3><span class="when mono">May 2025 – Present</span></header>
-<p class="client">Poornam Infovision (Bobcares) · Client: LifeNet Health, Virginia, USA</p>
+<p class="client">Poornam Infovision (Bobcares) · Client: <b>LifeNet Health</b>, Virginia, USA</p>
 <ul class="tags"><li>Azure</li><li>AKS</li><li>Terraform</li><li>Istio</li><li>Azure DevOps</li><li>Prometheus</li><li>Grafana</li></ul>
 <ul class="pts">
 <li>Own and operate production AKS clusters across Dev, UAT and Production: cluster upgrades, node image updates, certificate renewals and liveness/readiness probe fixes.</li>
@@ -38,9 +207,9 @@
 </ul>
 </article>
 
-<article class="job">
+<article class="job glass">
 <header><h3>Platform Engineer</h3><span class="when mono">Mar 2024 – Apr 2025</span></header>
-<p class="client">Poornam Infovision (Bobcares) · Client: WorX Software (TagworX), UK</p>
+<p class="client">Poornam Infovision (Bobcares) · Client: <b>WorX Software (TagworX)</b>, UK</p>
 <ul class="tags"><li>AWS</li><li>Terraform</li><li>CodePipeline</li><li>Bitbucket</li><li>MongoDB Atlas</li><li>Prometheus</li><li>Grafana</li></ul>
 <ul class="pts">
 <li>Designed, deployed and managed scalable AWS infrastructure (EC2, VPC, IAM, ALB, Route 53, S3, CloudFront, Security Groups) for high availability, security and reliability.</li>
@@ -51,9 +220,9 @@
 </ul>
 </article>
 
-<article class="job">
+<article class="job glass">
 <header><h3>Software Engineer</h3><span class="when mono">Jun 2023 – Jan 2024</span></header>
-<p class="client">Poornam Infovision (Bobcares) · Client: Craft CI (QTX)</p>
+<p class="client">Poornam Infovision (Bobcares) · Client: <b>Craft CI (QTX)</b></p>
 <ul class="tags"><li>AWS</li><li>Linux</li><li>Bitbucket</li><li>Laravel</li><li>Angular</li><li>MySQL</li></ul>
 <ul class="pts">
 <li>Designed highly available AWS infrastructure for a PHP Laravel, Angular and MySQL SaaS app: EC2 Auto Scaling, ALB, Multi-AZ RDS with Read Replicas, S3, ElastiCache (Redis) and Amplify.</li>
@@ -61,43 +230,117 @@
 <li>Diagnosed and resolved deployment, CORS, API connectivity and networking issues across environments, improving stability and release reliability.</li>
 </ul>
 </article>
+</div>
 </section>
 
-<section id="skills">
+<section id="skills" class="rv">
 <h2>Skills</h2>
 <p class="sub">Tools I use day to day.</p>
 <div class="skills">
-<div><h3>Cloud</h3><p>Azure (AKS, ACR, Private Endpoints, Private DNS, Cosmos DB, Storage, Azure DevOps), AWS (EKS, EC2, VPC, IAM, ALB, Route 53, S3, RDS, CloudFront, CloudWatch, WAF), GCP (basics)</p></div>
-<div><h3>Containers and orchestration</h3><p>Kubernetes (AKS, EKS), Docker, Helm, Istio service mesh, NGINX</p></div>
-<div><h3>Infrastructure as code</h3><p>Terraform: reusable modules, multi-environment provisioning and automation</p></div>
-<div><h3>CI/CD and automation</h3><p>Azure DevOps (self-hosted agents), AWS CodePipeline, AWS CodeBuild, Jenkins, GitHub Actions, Bitbucket, Bash, Python (basic)</p></div>
-<div><h3>Observability</h3><p>Prometheus, Grafana, Azure Managed Prometheus, AWS CloudWatch, CloudTrail, alerting, root cause analysis</p></div>
-<div><h3>Security / DevSecOps</h3><p>Trivy, SonarQube, SonarCloud, OWASP Dependency-Check, AWS WAF, GuardDuty, Security Hub, Secrets Manager, KMS, private networking</p></div>
-<div><h3>Other</h3><p>Git, Linux, MongoDB Atlas, Azure Cosmos DB, MySQL, AWS RDS, Jira, Azure DevOps Boards</p></div>
+<div class="glass"><h3>Cloud</h3><ul class="chips"><li>Azure</li><li>AKS</li><li>ACR</li><li>Private Endpoints</li><li>Private DNS</li><li>Cosmos DB</li><li>Azure Storage</li><li>AWS</li><li>EKS</li><li>EC2</li><li>VPC</li><li>IAM</li><li>ALB</li><li>Route 53</li><li>S3</li><li>RDS</li><li>CloudFront</li><li>CloudWatch</li><li>GCP (basics)</li></ul></div>
+<div class="glass"><h3>Containers and orchestration</h3><ul class="chips"><li>Kubernetes</li><li>AKS</li><li>EKS</li><li>Docker</li><li>Helm</li><li>Istio</li><li>NGINX</li></ul></div>
+<div class="glass"><h3>Infrastructure as code</h3><ul class="chips"><li>Terraform</li><li>Reusable modules</li><li>Multi-environment provisioning</li></ul></div>
+<div class="glass"><h3>CI/CD and automation</h3><ul class="chips"><li>Azure DevOps</li><li>Self-hosted agents</li><li>AWS CodePipeline</li><li>AWS CodeBuild</li><li>Jenkins</li><li>GitHub Actions</li><li>Bitbucket</li><li>Bash</li><li>Python (basic)</li></ul></div>
+<div class="glass"><h3>Observability</h3><ul class="chips"><li>Prometheus</li><li>Grafana</li><li>Azure Managed Prometheus</li><li>CloudWatch</li><li>CloudTrail</li><li>Alerting</li><li>RCA</li></ul></div>
+<div class="glass"><h3>Security / DevSecOps</h3><ul class="chips"><li>Trivy</li><li>SonarQube</li><li>SonarCloud</li><li>OWASP Dependency-Check</li><li>AWS WAF</li><li>GuardDuty</li><li>Security Hub</li><li>Secrets Manager</li><li>KMS</li><li>Private networking</li></ul></div>
+<div class="glass"><h3>Other</h3><ul class="chips"><li>Git</li><li>Linux</li><li>MongoDB Atlas</li><li>Cosmos DB</li><li>MySQL</li><li>AWS RDS</li><li>Jira</li><li>Azure DevOps Boards</li></ul></div>
 </div>
 </section>
 
-<section id="credentials">
+<section id="credentials" class="rv">
 <h2>Credentials</h2>
 <p class="sub">Certifications, education and languages.</p>
 <div class="two">
-<div><h3>Certifications</h3><ul>
-<li>AWS Certified Cloud Practitioner (2023)</li>
-<li>Cisco Certified Network Associate, Routing and Switching (CCNA) (2020)</li></ul></div>
-<div><h3>Education</h3><ul>
-<li>B.Tech, Electronics and Communications Engineering<br>CMR Engineering College, Hyderabad · 2017–2021</li></ul></div>
-<div><h3>Languages</h3><ul><li>English (advanced)</li><li>Telugu (advanced)</li><li>Hindi (intermediate)</li></ul></div>
+<div class="glass"><h3>Certifications</h3><ul>
+<li>AWS Certified Cloud Practitioner <small>· 2023</small></li>
+<li>Cisco Certified Network Associate, Routing and Switching (CCNA) <small>· 2020</small></li>
+<li>AWS Certified Solutions Architect – Associate <small>· in progress</small></li></ul></div>
+<div class="glass"><h3>Education</h3><ul>
+<li>B.Tech, Electronics and Communications Engineering<br><small>CMR Engineering College, Hyderabad · 2017–2021</small></li></ul></div>
+<div class="glass"><h3>Languages</h3><ul><li>English <small>· advanced</small></li><li>Telugu <small>· advanced</small></li><li>Hindi <small>· intermediate</small></li></ul></div>
 </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="resume" class="resume rv">
+<h2>Resume</h2>
+<p class="sub">A one-page summary of my experience, skills and certifications.</p>
+<div class="rcard glass">
+<div><h3>Kolluri Nikhil: Platform | DevOps | DevSecOps Engineer</h3><p class="muted">PDF · updated 2026 · 4+ years on Azure and AWS</p></div>
+<div class="btns"><a class="btn pri" href="Kolluri_Nikhil_Resume.pdf" download>Download PDF</a><a class="btn sec" href="Kolluri_Nikhil_Resume.pdf" target="_blank" rel="noopener">View in browser</a></div>
+</div>
+</section>
+
+<section id="contact" class="contact rv">
 <h2>Let’s talk</h2>
 <p>I’m open to Platform, DevOps, DevSecOps and Cloud Infrastructure roles. Based in Kochi, Kerala, India.</p>
 <div class="cgrid">
-<a class="ccard" href="mailto:nikhilkolluri14@gmail.com"><span class="mono">Email</span><b>nikhilkolluri14@gmail.com</b></a>
-<a class="ccard" href="tel:+919182773929"><span class="mono">Phone</span><b>+91 91827 73929</b></a>
-<a class="ccard" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener"><span class="mono">LinkedIn</span><b>linkedin.com/in/kolluri-nikhil</b></a>
+<a class="ccard glass" href="mailto:nikhilkolluri14@gmail.com"><span class="mono">Email</span><b>nikhilkolluri14@gmail.com</b></a>
+<a class="ccard glass" href="tel:+919182773929"><span class="mono">Phone</span><b>+91 91827 73929</b></a>
+<a class="ccard glass" href="https://linkedin.com/in/kolluri-nikhil" rel="noopener"><span class="mono">LinkedIn</span><b>linkedin.com/in/kolluri-nikhil</b></a>
 </div>
 </section>
+</main>
 
-<footer>© 2026 Kolluri Nikhil</footer>
+<footer><span>© 2026 Kolluri Nikhil</span><a href="#top">Back to top ↑</a></footer>
+</div>
+
+<script>
+(function(){
+var r=document.documentElement,k="theme",s=null;
+try{s=localStorage.getItem(k)}catch(e){}
+if(s)r.setAttribute("data-theme",s);
+document.getElementById("theme").addEventListener("click",function(){
+var cur=r.getAttribute("data-theme")||"dark",n=cur==="dark"?"light":"dark";
+r.setAttribute("data-theme",n);try{localStorage.setItem(k,n)}catch(e){}});
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var p=document.getElementById("progress");
+addEventListener("scroll",function(){var h=r.scrollHeight-innerHeight;p.style.width=(h>0?scrollY/h*100:0)+"%"},{passive:true});
+var sp=document.getElementById("spot");
+if(!rm)addEventListener("pointermove",function(e){sp.style.setProperty("--mx",e.clientX+"px");sp.style.setProperty("--my",e.clientY+"px")},{passive:true});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.08});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+var links=document.querySelectorAll("nav .links a");
+var so=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+x.target.id)})}})},{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section").forEach(function(el){so.observe(el)});
+/* count-up */
+document.querySelectorAll("[data-count]").forEach(function(el){
+if(rm)return;var t=parseFloat(el.dataset.count),suf=el.dataset.suffix||"",dec=t%1?1:0,st=null;
+function f(ts){st=st||ts;var q=Math.min((ts-st)/1200,1);el.textContent=(t*q).toFixed(dec)+(q===1?suf:"");if(q<1)requestAnimationFrame(f)}
+requestAnimationFrame(f)});
+/* type out roles once */
+var el=document.getElementById("typed"),full="Platform | DevOps | DevSecOps Engineer";
+if(!rm){var j=0;el.textContent="";(function tick(){j++;el.textContent=full.slice(0,j);if(j<full.length)setTimeout(tick,60)})();}
+})();
+/* multi-cloud network background: AWS (amber) + Azure (blue) nodes linking up */
+(function(){
+var cv=document.getElementById("net"),cx=cv.getContext("2d"),W,H,D=Math.min(devicePixelRatio||1,2),N=[],m={x:-999,y:-999},cA,cB,tk=0;
+var hubs=[["EKS",0],["EC2",0],["S3",0],["VPC",0],["AKS",1],["ACR",1],["Cosmos DB",1],["VNet",1],["Terraform",2]];
+function col(){var c=getComputedStyle(document.documentElement);cB=c.getPropertyValue("--accent").trim();cA=c.getPropertyValue("--accent2").trim()}
+function C(t){return t===0?cA:t===1?cB:"#a78bfa"}
+function init(){W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0);
+var n=Math.round(Math.min(70,W*H/20000));N=[];
+for(var i=0;i<n+hubs.length;i++){var h=i<hubs.length;N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,t:h?hubs[i][1]:i%2,r:h?5:1.8,l:h?hubs[i][0]:""})}}
+function draw(){
+if(++tk%90===1)col();
+cx.clearRect(0,0,W,H);
+var L=W<700?110:150;
+for(var i=0;i<N.length;i++){var a=N[i];
+if(!reduce){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+var dx=a.x-m.x,dy=a.y-m.y,d=dx*dx+dy*dy;if(d<14400){a.x+=dx*.0008*(120-Math.sqrt(d))/10;a.y+=dy*.0008*(120-Math.sqrt(d))/10}}
+for(var j=i+1;j<N.length;j++){var b=N[j],x=a.x-b.x,y=a.y-b.y,q=x*x+y*y;
+if(q<L*L){var al=(1-Math.sqrt(q)/L)*.55,g=cx.createLinearGradient(a.x,a.y,b.x,b.y);
+g.addColorStop(0,C(a.t));g.addColorStop(1,C(b.t));cx.globalAlpha=al;cx.strokeStyle=g;cx.lineWidth=a.t!==b.t?1.1:.7;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}}
+for(var k=0;k<N.length;k++){var n=N[k];cx.globalAlpha=n.l?.95:.6;cx.fillStyle=C(n.t);cx.beginPath();cx.arc(n.x,n.y,n.r,0,6.283);cx.fill();
+if(n.l){cx.globalAlpha=.25;cx.beginPath();cx.arc(n.x,n.y,n.r+5,0,6.283);cx.fill();cx.globalAlpha=.8;cx.font="500 11px JetBrains Mono,monospace";cx.fillText(n.l,n.x+11,n.y+4)}}
+cx.globalAlpha=1;
+if(!reduce&&!document.hidden)requestAnimationFrame(draw)}
+var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+col();init();draw();
+addEventListener("resize",function(){init();if(reduce)draw()});
+addEventListener("pointermove",function(e){m.x=e.clientX;m.y=e.clientY},{passive:true});
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&!reduce)requestAnimationFrame(draw)});
+document.getElementById("theme").addEventListener("click",function(){setTimeout(function(){col();if(reduce)draw()},50)});
+})();
+</script>
+</body>
+</html>
